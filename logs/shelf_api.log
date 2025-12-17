@@ -1,0 +1,19 @@
+2025-12-17 14:59:42,098 INFO: Shelf Intelligence API startup [in D:\techjar\yolo\app2.py:66]
+2025-12-17 15:51:10,573 INFO: Shelf Intelligence API startup [in D:\techjar\yolo\app2.py:66]
+2025-12-17 16:03:42,969 INFO: Shelf Intelligence API startup [in D:\techjar\yolo\app2.py:66]
+2025-12-17 16:04:49,366 INFO: Shelf Intelligence API startup [in D:\techjar\yolo\app2.py:66]
+2025-12-17 16:08:29,394 INFO: Analysis request received [in D:\techjar\yolo\app2.py:281]
+2025-12-17 16:08:29,397 WARNING: No image provided in request [in D:\techjar\yolo\app2.py:285]
+2025-12-17 16:10:55,674 INFO: Analysis request received [in D:\techjar\yolo\app2.py:281]
+2025-12-17 16:10:55,676 WARNING: No image provided in request [in D:\techjar\yolo\app2.py:285]
+2025-12-17 16:20:49,400 INFO: Shelf Intelligence API startup
+2025-12-17 16:21:31,366 INFO: Analysis request received
+2025-12-17 16:21:31,467 INFO: Analyzing image: WhatsApp Image 2025-12-13 at 7.35.29 PM.jpeg
+2025-12-17 16:21:43,332 INFO: Analysis complete: 48 products found
+2025-12-17 16:26:19,808 INFO: Analysis request received
+2025-12-17 16:26:19,812 INFO: Cache hit: 840a2159
+2025-12-17 16:29:03,587 INFO: Analysis request received
+2025-12-17 16:29:03,613 INFO: Analyzing image: shutterstock_1723731022.jpg
+2025-12-17 16:29:24,715 INFO: Analysis complete: 100 products found
+2025-12-17 16:37:41,251 INFO: Analysis request received
+2025-12-17 16:37:41,262 INFO: Cache hit: 1223351c
